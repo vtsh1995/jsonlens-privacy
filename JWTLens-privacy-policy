@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for the JWTLens Chrome extension.">
+  <title>JWTLens Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f5f7fb;
+    }
+
+    body {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px;
+      line-height: 1.65;
+    }
+
+    main {
+      padding: 36px;
+      background: #fff;
+      border: 1px solid #e1e6ef;
+      border-radius: 12px;
+      box-shadow: 0 8px 28px rgb(23 32 51 / 6%);
+    }
+
+    h1, h2 {
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #16213e;
+    }
+
+    a {
+      color: #075fc7;
+    }
+
+    .effective-date {
+      color: #526078;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 16px;
+      }
+
+      main {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>JWTLens Privacy Policy</h1>
+    <p class="effective-date">Effective date: December 28, 2026</p>
+
+    <p>
+      JWTLens is a Chrome extension that lets users decode a compact JSON Web
+      Token (JWT) they choose to paste into the extension popup.
+    </p>
+
+    <h2>Information processed</h2>
+    <p>
+      A JWT may contain authentication information and personally identifiable
+      information, such as a name, email address, or identifier. When you paste
+      a JWT and choose Decode token, JWTLens processes the token, including its
+      header, payload, and signature segment, in the popup to display the
+      decoded header and claims.
+    </p>
+    <p>
+      JWTLens does not verify the token's signature or establish that the token
+      is authentic or safe to use.
+    </p>
+
+    <h2>How information is used, stored, and shared</h2>
+    <p>
+      JWTLens uses the pasted token only to provide its decoding and display
+      features. Processing happens locally in the extension popup. JWTLens does
+      not transmit tokens or decoded content to the developer or other servers,
+      persistently store them, or use them for analytics or advertising.
+    </p>
+    <p>
+      The token remains in the popup until you clear it or close the popup.
+    </p>
+    <p>
+      If you click a copy button, JWTLens places the selected decoded JSON on
+      your system clipboard. Clipboard contents are managed by your browser and
+      operating system.
+    </p>
+
+    <h2>Permissions and website access</h2>
+    <p>
+      JWTLens requests no Chrome permissions and does not access websites.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      For questions about this policy, contact
+      <a href="mailto:vtsh1995@gmail.com">vtsh1995@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>
